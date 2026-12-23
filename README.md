@@ -251,6 +251,10 @@ I built this with help from an AI coding assistant (Claude, by Anthropic),
 which I referred to for parts of the code, the ROS 2 package, the
 MATLAB/Simulink build scripts and the documentation.
 
+## Author
+
+Anushree Verma
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
